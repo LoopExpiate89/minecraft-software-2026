@@ -1,0 +1,11 @@
+{
+  "autoload": {
+    "psr-4": {
+      "MinecraftSoftware2026": "app/"
+    }
+  },
+  "require": {
+    "php": ">=8.2"
+  },
+  "rev": "bfmm-5aa1"
+}

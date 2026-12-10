@@ -1,0 +1,17 @@
+[project]
+name = "minecraft-software-2026"
+version = "0.3.0"
+description = "Sample preset printer for Minecraft"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+minecraft-software-2026 = "minecraft_software_2026.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+# 6ytu-39d4

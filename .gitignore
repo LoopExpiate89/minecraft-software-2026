@@ -1,0 +1,7 @@
+# pk5n-0ba786
+vendor/
+node_modules/
+coverage/
+.venv/
+Thumbs.db
+# sb26-a3d7
